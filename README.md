@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi!👋 I'm Chaitra
+AI&ML undergraduate student. 
 
-<!--
-**chaitra-70/chaitra-70** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+About me
+- Interested in AI&ML
+- Exploring LLMs and RAG
+- Learning and experimenting with new technologies
+- Built few ml models
+- Gaining experience by building projects.
+  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech Stack
+- Languages : Python, SQL
+- ML and DL
+- Tools: Github, Jupyter Notebook, Pycharm, Vscode
