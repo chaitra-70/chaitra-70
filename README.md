@@ -13,4 +13,4 @@ About me
 Tech Stack
 - Languages : Python, SQL
 - ML and DL
-- Tools: Github, Jupyter Notebook, Pycharm, Vscode
+- Tools: Github, Jupyter Notebook, Pycharm, Hugging face
